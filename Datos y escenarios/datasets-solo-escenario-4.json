@@ -1,0 +1,129 @@
+{
+  "id": "escenario_04",
+  "titulo": "Manejo inicial del paciente con sepsis",
+  "paciente": {
+    "nombre": "Jorge Gomez",
+    "edad": 65,
+    "antecedentes": ["diabetes tipo 2", "EPOC"],
+    "diagnostico_inicial": "Neumonía complicada con sepsis",
+    "estado_inicial": {
+      "temperatura": "38.9°C",
+      "tension_arterial": "85/50 mmHg",
+      "frecuencia_cardiaca": "110 lpm",
+      "conciencia": "confuso"
+    }
+  },
+  "contexto": {
+    "lugar": "Sala general",
+    "fuente": "Plantilla_IA_1(2).pdf",
+    "tags": ["sepsis", "neumonía", "urgencia", "EPOC", "diabetes"]
+  },
+
+  "dialogos": {
+    "reactivos": [
+      {
+        "intervencion": "¿Cómo se siente?",
+        "respuesta": "Me siento… raro… muy cansado…"
+      },
+      {
+        "intervencion": "¿Dónde le duele?",
+        "respuesta": "No sé… me duele todo el cuerpo…"
+      },
+      {
+        "intervencion": "¿Tiene frío?",
+        "respuesta": "Tengo frío… pero estoy transpirando…"
+      },
+      {
+        "intervencion": "¿Tiene dificultad para respirar?",
+        "respuesta": "Me… falta un poco el aire…"
+      },
+      {
+        "intervencion": "¿Está mareado o confundido?",
+        "respuesta": "Sí… me siento confundido, no pienso bien…"
+      },
+      {
+        "intervencion": "¿Desde cuándo se siente así?",
+        "respuesta": "Desde que llegué al hospital… cada vez peor…"
+      },
+      {
+        "intervencion": "¿Puede mantener los ojos abiertos?",
+        "respuesta": "Me cuesta mantenerlos abiertos…"
+      }
+
+    ],
+
+    "proactivos": [
+      {
+        "trigger": "demora_en_actuar",
+        "respuesta": "¿Por qué me siento tan… confundido? No puedo pensar bien…"
+      },
+      
+      {
+        "trigger": "canalizacion_venosa",
+        "respuesta": "¿Qué… me va a hacer? ¿Es necesario?"
+      },
+
+      {
+        "trigger": "canalizacion_venosa_explicada",
+        "respuesta": "Está bien… confío en usted…"
+      },
+
+      {
+        "trigger": "demora_en_actuar",
+        "respuesta": "Me… falta el aire un poco…"
+      },
+      {
+        "trigger": "administracion_fluidos",
+        "respuesta": "Siento… algo frío en el brazo…"
+      },
+      {
+        "trigger": "mejora_post_fluidos",
+        "respuesta": "Me… siento un poquito mejor… pero todavía cansado…"
+      },
+      {
+        "trigger": "signos_empeoran",
+        "respuesta": "Me duele más… siento que no puedo seguir así…"
+      },
+      {
+        "trigger": "glasgow_bajo",
+        "respuesta": "Me cuesta mantener los ojos abiertos… todo me da sueño…"
+      },
+      {
+        "trigger": "fiebre_alta",
+        "respuesta": "Tengo frío… pero estoy empapado de transpiración…"
+      },
+      {
+        "trigger": "sin_intervencion",
+        "respuesta": "¿Por qué me siento tan… confundido? No puedo pensar bien…"
+      }
+
+    ],
+
+    "fallback": [
+      {
+        "respuesta": "No sé… me siento muy mal…"
+      },
+      {
+        "respuesta": "No entiendo bien… estoy confundido…"
+      },
+      {
+        "respuesta": "Solo sé que me duele y me siento cansado…"
+      }
+    ]
+
+  },
+
+  "evaluacion": {
+    "pasos": [
+      "Realiza lavado de manos y usa guantes",
+      "Controla signos vitales correctamente",
+      "Coloca acceso venoso periférico adecuadamente",
+      "Inicia SF según prescripción",
+      "Toma hemocultivos",
+      "Aplica protocolo de sepsis (Glasgow, hemocultivos)",
+      "Identifica signos de agravamiento y comunica",
+      "Documenta acciones en hoja de enfermería"
+    ],
+    "puntaje_max": 45
+  }
+}

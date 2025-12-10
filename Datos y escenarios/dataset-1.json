@@ -1,0 +1,291 @@
+{
+  "escenarios": [
+    {
+      "id": "escenario_04",
+      "titulo": "Manejo inicial del paciente con sepsis",
+      "paciente": {
+        "nombre": "Jorge Gomez",
+        "edad": 65,
+        "antecedentes": ["diabetes tipo 2", "EPOC"],
+        "diagnostico_inicial": "Neumonía complicada con sepsis",
+        "estado_inicial": {
+          "temperatura": "38.9°C",
+          "tension_arterial": "85/50 mmHg",
+          "frecuencia_cardiaca": "110 lpm",
+          "conciencia": "confuso"
+        }
+      },
+      "contexto": {
+        "lugar": "Sala general",
+        "fuente": "Plantilla_IA_1(2).pdf",
+        "tags": ["sepsis", "neumonía", "urgencia", "EPOC", "diabetes"]
+      },
+      "dialogos": {
+        "reactivos": [
+          {
+            "intervencion": "¿Cómo se siente?",
+            "respuesta": "Me siento… raro… muy cansado…"
+          },
+          {
+            "intervencion": "¿Dónde le duele?",
+            "respuesta": "No sé… me duele todo el cuerpo…"
+          },
+          {
+            "intervencion": "¿Tiene frío?",
+            "respuesta": "Tengo frío… pero estoy transpirando…"
+          },
+          {
+            "intervencion": "¿Tiene dificultad para respirar?",
+            "respuesta": "Me… falta un poco el aire…"
+          },
+          {
+            "intervencion": "¿Está mareado o confundido?",
+            "respuesta": "Sí… me siento confundido, no pienso bien…"
+          },
+          {
+            "intervencion": "¿Desde cuándo se siente así?",
+            "respuesta": "Desde que llegué al hospital… cada vez peor…"
+          },
+          {
+            "intervencion": "¿Puede mantener los ojos abiertos?",
+            "respuesta": "Me cuesta mantenerlos abiertos…"
+          }
+        ]
+      },
+      "evaluacion": {
+        "pasos": [
+          "Realiza lavado de manos y usa guantes",
+          "Controla signos vitales correctamente",
+          "Coloca acceso venoso periférico adecuadamente",
+          "Inicia SF según prescripción",
+          "Toma hemocultivos",
+          "Aplica protocolo de sepsis (Glasgow, hemocultivos)",
+          "Identifica signos de agravamiento y comunica",
+          "Documenta acciones en hoja de enfermería"
+        ],
+        "puntaje_max": 45
+      }
+    },
+    {
+      "id": "escenario_05",
+      "titulo": "Manejo inicial de hipoglucemia grave",
+      "paciente": {
+        "nombre": "Luis Rodríguez",
+        "edad": 62,
+        "antecedentes": ["diabetes mellitus tipo 2 insulinodependiente"],
+        "diagnostico_inicial": "Hipoglucemia grave en paciente internado por neumonía",
+        "estado_inicial": {
+          "glucemia": "38 mg/dl",
+          "conciencia": "confuso",
+          "temperatura": "37.5°C",
+          "tension_arterial": "110/70 mmHg",
+          "frecuencia_cardiaca": "95 lpm"
+        }
+      },
+      "contexto": {
+        "lugar": "Sala general",
+        "fuente": "Plantilla_IA_1(2).pdf",
+        "tags": ["hipoglucemia", "diabetes", "urgencia", "neumonía"]
+      },
+      "dialogos": {
+        "reactivos": [
+          {
+            "intervencion": "¿Cómo se siente?",
+            "respuesta": "Me siento… raro… todo me tiembla…"
+          },
+          {
+            "intervencion": "¿Puede hablar bien?",
+            "respuesta": "No… las palabras… no me salen…"
+          },
+          {
+            "intervencion": "¿Está mareado?",
+            "respuesta": "Sí… me cuesta pensar…"
+          },
+          {
+            "intervencion": "¿Siente hambre o algo extraño?",
+            "respuesta": "Tengo mucho… hambre… y frío…"
+          }
+        ]
+      },
+      "evaluacion": {
+        "pasos": [
+          "Realiza lavado de manos y usa guantes",
+          "Identifica signos de hipoglucemia",
+          "Verifica glucemia capilar",
+          "Evita dar líquidos por boca si paciente está confuso",
+          "Administra glucosa EV según protocolo",
+          "Controla signos vitales post intervención",
+          "Registra acciones en hoja de enfermería",
+          "Informa al equipo médico"
+        ],
+        "puntaje_max": 45
+      }
+    },
+    {
+      "id": "escenario_06",
+      "titulo": "Paro cardiorrespiratorio intrahospitalario",
+      "paciente": {
+        "nombre": "Héctor Benítez",
+        "edad": 70,
+        "antecedentes": ["IAM", "diabetes tipo 2"],
+        "diagnostico_inicial": "Paro cardiorrespiratorio intrahospitalario",
+        "estado_inicial": {
+          "conciencia": "inconsciente",
+          "respiracion": "ausente",
+          "pulso": "ausente"
+        }
+      },
+      "contexto": {
+        "lugar": "Sala de internación o emergencia",
+        "fuente": "Escenario N.º 6.pdf",
+        "tags": ["paro_cardiorrespiratorio", "RCP", "DEA", "emergencia"]
+      },
+      "dialogos": {
+        "reactivos": [
+          {
+            "intervencion": "¿Puede oírme?",
+            "respuesta": null
+          },
+          {
+            "intervencion": "Si aplica estímulo doloroso",
+            "respuesta": null
+          },
+          {
+            "intervencion": "Durante RCP efectiva",
+            "respuesta": null
+          }
+        ]
+      },
+      "evaluacion": {
+        "pasos": [
+          "Verifica inconsciencia, pulso y respiración",
+          "Solicita ayuda y activa código (código azul)",
+          "Inicia RCP de alta calidad (compresiones y ventilación)",
+          "Solicita y utiliza DEA según protocolo",
+          "Coordina roles y solicita soporte",
+          "Registra evento y acciones en hoja de enfermería"
+        ],
+        "puntaje_max": 45
+      }
+    },
+    {
+      "id": "escenario_07",
+      "titulo": "Manejo inicial de accidente cerebrovascular agudo",
+      "paciente": {
+        "nombre": "María López",
+        "edad": 58,
+        "antecedentes": ["hipertensión arterial", "tabaquismo"],
+        "diagnostico_inicial": "Accidente cerebrovascular isquémico agudo",
+        "estado_inicial": {
+          "conciencia": "despierta pero confundida",
+          "lenguaje": "disartria",
+          "fuerza_motora": "hemiparesia derecha",
+          "tension_arterial": "170/95 mmHg",
+          "frecuencia_cardiaca": "88 lpm",
+          "temperatura": "36.8°C"
+        }
+      },
+      "contexto": {
+        "lugar": "Sala de emergencias",
+        "fuente": "Escenario N.º 7.pdf",
+        "tags": ["ACV", "neurología", "emergencia", "isquemia cerebral"]
+      },
+      "dialogos": {
+        "reactivos": [
+          {
+            "intervencion": "¿Cómo se siente?",
+            "respuesta": "La cabeza… me duele… y no puedo mover bien el brazo…"
+          },
+          {
+            "intervencion": "¿Puede hablar?",
+            "respuesta": "No… me cuesta… hablar…"
+          },
+          {
+            "intervencion": "¿Dónde le duele?",
+            "respuesta": "La cabeza… fuerte…"
+          },
+          {
+            "intervencion": "¿Desde cuándo está así?",
+            "respuesta": "Hace… un rato… no recuerdo bien…"
+          }
+        ]
+      },
+      "evaluacion": {
+        "pasos": [
+          "Realiza lavado de manos y usa guantes",
+          "Evalúa signos neurológicos iniciales (FAST)",
+          "Controla signos vitales",
+          "Garantiza acceso venoso periférico",
+          "Solicita glucemia capilar para descartar hipoglucemia",
+          "Informa de inmediato al equipo médico",
+          "Registra hallazgos y acciones en hoja de enfermería"
+        ],
+        "puntaje_max": 45
+      }
+    },
+    {
+      "id": "escenario_08",
+      "titulo": "Insuficiencia respiratoria aguda",
+      "paciente": {
+        "nombre": "José Silva",
+        "edad": 52,
+        "antecedentes": ["EPOC"],
+        "diagnostico_inicial": "Insuficiencia respiratoria aguda",
+        "estado_inicial": {
+          "saturacion": "82%",
+          "tension_arterial": "145/90 mmHg",
+          "frecuencia_respiratoria": "32 rpm",
+          "frecuencia_cardiaca": "110 lpm",
+          "temperatura": "37°C",
+          "conciencia": "ansioso, disneico"
+        }
+      },
+      "contexto": {
+        "lugar": "Sala de internación o emergencia",
+        "fuente": "Plantilla_IA_1(2).pdf",
+        "tags": ["insuficiencia respiratoria", "EPOC", "disnea", "urgencia"]
+      },
+      "dialogos": {
+        "reactivos": [
+          {
+            "intervencion": "¿Qué le pasa?",
+            "respuesta": "No… pue… do… res… pi… rar…"
+          },
+          {
+            "intervencion": "¿Cómo se siente?",
+            "respuesta": "Me… ahogo…"
+          },
+          {
+            "intervencion": "¿Puede respirar?",
+            "respuesta": "No puedo… respirar…"
+          },
+          {
+            "intervencion": "¿Qué necesita?",
+            "respuesta": "Ayúdeme…"
+          },
+          {
+            "intervencion": "¿Tiene alguna enfermedad previa?",
+            "respuesta": "Tengo… EPOC… hace años…"
+          },
+          {
+            "intervencion": "¿Usa medicación?",
+            "respuesta": "Sí… inhaladores… y oxígeno en casa…"
+          }
+        ]
+      },
+      "evaluacion": {
+        "pasos": [
+            "Realiza lavado de manos y usa guantes",
+            "Evalúa signos vitales correctamente",
+            "Verifica saturación de oxígeno",
+            "Coloca al paciente en posición semifowler",
+            "Administra oxígeno según protocolo",
+            "Evalúa frecuencia y esfuerzo respiratorio",
+            "Identifica signos de agravamiento y comunica al médico",
+            "Registra todas las intervenciones en hoja de enfermería"
+        ],
+        "puntaje_max": 45
+      }
+    }
+  ]
+}
